@@ -51,9 +51,48 @@ def frame(width, height, body, title):
 <rect x="1" y="1" width="{width-2}" height="{height-2}" rx="16" fill="#101422" stroke="#37304f"/>
 <g font-family="Segoe UI,Arial,sans-serif">{body}</g></svg>'''
 
+
+def render_snake(calendar):
+    import math
+    weeks = calendar["weeks"]
+    step = 12
+    width = max(702, 48 + len(weeks) * step)
+    points = []
+    for col in range(len(weeks)):
+        rows = range(7) if col % 2 == 0 else range(6, -1, -1)
+        points.extend((28 + col * step, 76 + row * step) for row in rows)
+    if len(points) < 2:
+        return
+    distance = [0.0]
+    for a, b in zip(points, points[1:]):
+        distance.append(distance[-1] + math.hypot(b[0]-a[0], b[1]-a[1]))
+    total = distance[-1]
+    path = "M" + " L".join(f"{x} {y}" for x, y in points)
+    colors = ["#25263b", "#4d3385", "#7645c5", "#a970ff", "#40e4ec"]
+    maximum = max((d["contributionCount"] for w in weeks for d in w["contributionDays"]), default=0)
+    body = '<text x="24" y="33" fill="#c49aff" font-size="20" font-weight="700">Contribution Snake</text>'
+    body += '<text x="24" y="53" fill="#aebbd2" font-size="13">A journey through the last year of contributions</text>'
+    for col, week in enumerate(weeks):
+        for day in week["contributionDays"]:
+            row = day["weekday"]
+            count = day["contributionCount"]
+            level = 0 if not count else min(4, 1 + (count-1)*4//max(1, maximum))
+            x, y = 24 + col*step, 72 + row*step
+            animation = ""
+            if count:
+                index = col*7 + (row if col % 2 == 0 else 6-row)
+                t = max(.001, min(.995, distance[index]/total))
+                animation = f'<animate attributeName="fill" values="{colors[level]};{colors[level]};{colors[0]};{colors[0]}" keyTimes="0;{t:.5f};{t+.003:.5f};1" dur="28s" repeatCount="indefinite"/>'
+            body += f'<rect x="{x}" y="{y}" width="8" height="8" rx="2" fill="{colors[level]}"><title>{esc(day["date"])}: {count} contributions</title>{animation}</rect>'
+    body += f'<path d="{path}" fill="none" stroke="#ff54ac" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="32 {total+40:.2f}" stroke-dashoffset="32"><animate attributeName="stroke-dashoffset" from="32" to="-{total:.2f}" dur="28s" repeatCount="indefinite"/></path>'
+    body += f'<circle r="5" fill="#ff9ed1" stroke="#ff54ac" stroke-width="1"><animateMotion path="{path}" dur="28s" calcMode="paced" repeatCount="indefinite"/></circle>'
+    body += '<text x="24" y="177" fill="#aebbd2" font-size="12">GitHub contributions · animated</text>'
+    (ROOT / "snake.svg").write_text(frame(width, 194, body, "Animated contribution snake"), encoding="utf-8")
+
 def main():
     user = fetch_page(None)
     calendar = user["contributionsCollection"]["contributionCalendar"]
+    render_snake(calendar)
     repos = user["repositories"]
     nodes = list(repos["nodes"])
     while repos["pageInfo"]["hasNextPage"]:
