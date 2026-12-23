@@ -76,6 +76,10 @@
 
 <a href="https://github.com/zeeshan2alam?tab=overview"><img src="./activity.svg" alt="GitHub contribution calendar" width="100%" /></a>
 
+### 🐍 Contribution Snake
+
+<img src="./snake.svg" alt="Animated snake eating GitHub contribution cells" width="100%" />
+
 </div>
 
 ## 🚀 Featured Projects
