@@ -66,31 +66,24 @@
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=zeeshan2alam&amp;show_icons=true&amp;theme=radical&amp;hide_border=true" alt="GitHub statistics" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zeeshan2alam&amp;layout=compact&amp;theme=radical&amp;hide_border=true" alt="Most used languages" />
+<img src="./dashboard.svg" alt="Public GitHub statistics and languages" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=zeeshan2alam&amp;theme=radical&amp;hide_border=true" alt="GitHub contribution streak" />
+### 🏆 Developer Toolkit
 
-### 🏆 GitHub Achievements
-
-<img src="https://github-profile-trophy.vercel.app/?username=zeeshan2alam&amp;theme=radical&amp;no-frame=true&amp;row=1&amp;column=6" alt="GitHub achievement trophies" width="100%" />
+<img src="./toolkit.svg" alt="Python, FastAPI, OpenCV, SQL, Flask and Git toolkit badges" width="100%" />
 
 ### 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zeeshan2alam&amp;theme=tokyo-night&amp;hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+<a href="https://github.com/zeeshan2alam?tab=overview"><img src="./activity.svg" alt="GitHub contribution calendar" width="100%" /></a>
 
 </div>
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/zeeshan2alam/freshcart-grocery-store"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zeeshan2alam&amp;repo=freshcart-grocery-store&amp;theme=radical&amp;hide_border=true" alt="FreshCart Grocery Store" /></a>
-<a href="https://github.com/zeeshan2alam/freshcart-api"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zeeshan2alam&amp;repo=freshcart-api&amp;theme=radical&amp;hide_border=true" alt="FreshCart API" /></a>
-<a href="https://github.com/zeeshan2alam/Bank-Account-Management-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zeeshan2alam&amp;repo=Bank-Account-Management-System&amp;theme=tokyonight&amp;hide_border=true" alt="Bank Account Management System" /></a>
-<a href="https://github.com/zeeshan2alam/Student-Management-System"><img src="https://github-readme-stats.vercel.app/api/pin/?username=zeeshan2alam&amp;repo=Student-Management-System&amp;theme=tokyonight&amp;hide_border=true" alt="Student Management System" /></a>
-
-</div>
+- [FreshCart Grocery Store](https://github.com/zeeshan2alam/freshcart-grocery-store) — Responsive storefront with cart, checkout and admin features.
+- [FreshCart API](https://github.com/zeeshan2alam/freshcart-api) — FastAPI backend for products, offers, coupons, orders and stock.
+- [Bank Account Management System](https://github.com/zeeshan2alam/Bank-Account-Management-System) — Python and OOP.
+- [Student Management System](https://github.com/zeeshan2alam/Student-Management-System) — Python, SQLite and CRUD.
 
 ## 🎓 Education & Certifications
 
@@ -107,6 +100,5 @@ Sagar Institute of Science and Technology, Bhopal · 2021–2025 · CGPA 7.56/10
 
 <a href="https://zeeshan2alam.github.io/portfolio/">Portfolio</a> · <a href="https://linkedin.com/in/zeeshan-alam-4ab054428">LinkedIn</a>
 
-<img src="https://komarev.com/ghpvc/?username=zeeshan2alam&amp;label=Profile%20views&amp;color=8b5cf6&amp;style=flat-square" alt="Profile views" />
 
 </div>
