@@ -80,10 +80,20 @@
 
 ## 🚀 Featured Projects
 
-- [FreshCart Grocery Store](https://github.com/zeeshan2alam/freshcart-grocery-store) — Responsive storefront with cart, checkout and admin features.
-- [FreshCart API](https://github.com/zeeshan2alam/freshcart-api) — FastAPI backend for products, offers, coupons, orders and stock.
-- [Bank Account Management System](https://github.com/zeeshan2alam/Bank-Account-Management-System) — Python and OOP.
-- [Student Management System](https://github.com/zeeshan2alam/Student-Management-System) — Python, SQLite and CRUD.
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/zeeshan2alam/portfolio"><img src="./cards/portfolio.svg" alt="Portfolio" width="360" /></a></td>
+<td width="50%"><a href="https://github.com/zeeshan2alam/Bank-Account-Management-System"><img src="./cards/Bank-Account-Management-System.svg" alt="Bank Account System" width="360" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/zeeshan2alam/Student-Management-System"><img src="./cards/Student-Management-System.svg" alt="Student Management" width="360" /></a></td>
+<td width="50%"><a href="https://github.com/zeeshan2alam/forage-midas"><img src="./cards/forage-midas.svg" alt="Forage Midas" width="360" /></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/zeeshan2alam/freshcart-grocery-store"><img src="./cards/freshcart-grocery-store.svg" alt="FreshCart Store" width="360" /></a></td>
+<td width="50%"><a href="https://github.com/zeeshan2alam/freshcart-api"><img src="./cards/freshcart-api.svg" alt="FreshCart API" width="360" /></a></td>
+</tr>
+</table>
 
 ## 🎓 Education & Certifications
 
