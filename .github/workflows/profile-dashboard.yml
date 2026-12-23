@@ -28,8 +28,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dashboard.svg activity.svg
+          git add dashboard.svg activity.svg snake.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Update profile dashboard"
+            git commit -m "Update profile dashboard and snake"
             git push
           fi
