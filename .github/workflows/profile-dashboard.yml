@@ -1,0 +1,35 @@
+name: Update profile dashboard
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/profile_dashboard.py'
+      - '.github/workflows/profile-dashboard.yml'
+      - 'README.md'
+permissions:
+  contents: write
+concurrency:
+  group: profile-dashboard
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public profile statistics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: python3 scripts/profile_dashboard.py
+      - name: Save updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard.svg activity.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update profile dashboard"
+            git push
+          fi
